@@ -27,7 +27,9 @@ namespace TimaAssistant
         private void Form1_Load(object sender, EventArgs e)
         {
             LogMessage("TIMA Assistant initialized.");
-            
+            // Ensure top panel is docked first in layout z-order
+            pnlMdbTop.SendToBack();
+
             // Load saved encrypted FTP config if exists
             _currentFtpConfig = FtpConfig.LoadEncrypted();
             UpdateFtpConfigDisplay();

@@ -525,8 +525,8 @@ namespace TimaAssistant
             // 
             // tabMonitorInventory
             // 
-            tabMonitorInventory.Controls.Add(splitMdbMain);
             tabMonitorInventory.Controls.Add(pnlMdbTop);
+            tabMonitorInventory.Controls.Add(splitMdbMain);
             tabMonitorInventory.Location = new Point(4, 24);
             tabMonitorInventory.Name = "tabMonitorInventory";
             tabMonitorInventory.Padding = new Padding(5);
